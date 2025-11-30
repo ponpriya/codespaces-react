@@ -1,0 +1,42 @@
+
+
+
+
+.border-blue-700 {
+  border: blue;
+  border-radius: 255px;
+}
+.border-red-500 {
+  border: red;
+  border-radius: 25px;
+}
+.border-2{
+    border: 2px;
+}
+
+.text-2x1{
+   font-size: 1.5rem; /* or a similar large font size */
+   line-height: 2rem;
+}
+.bg-black{
+    background-color: black;
+}
+.bg-purple-400{
+    background-color: purple;
+}
+.flex{
+     display: flex
+
+} 
+.flex-col{
+    flex-direction: column;
+
+} 
+.rounded-1g{
+     border-radius: 1rem;
+
+}
+.p-24{
+     padding: 6rem;
+
+}
